@@ -3,6 +3,8 @@
 
 **Primetrade.ai | Data Science Intern Assignment**
 
+**GitHub:** https://github.com/MMH5429/primetrade-trader-sentiment-analysis
+
 ---
 
 ## Overview
